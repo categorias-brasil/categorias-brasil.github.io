@@ -1,5 +1,11 @@
 [
   {
+    "listing": "/blog.html",
+    "items": [
+      "/blog/intuicao-de-yoneda/index.html"
+    ]
+  },
+  {
     "listing": "/pesquisadores.html",
     "items": [
       "/pesquisadores/ana-tenorio/ana-tenorio.html",
@@ -32,19 +38,6 @@
     "items": []
   },
   {
-    "listing": "/blog.html",
-    "items": [
-      "/blog/intuicao-de-yoneda/index.html"
-    ]
-  },
-  {
-    "listing": "/participe.html",
-    "items": [
-      "/participe/como-contribuir.html",
-      "/participe/como-catalogar.html"
-    ]
-  },
-  {
     "listing": "/eventos.html",
     "items": [
       "/eventos/coend-reading-group.html",
@@ -61,6 +54,13 @@
       "/participe/como-contribuir.html",
       "/participe/como-catalogar.html",
       "/blog/intuicao-de-yoneda/index.html"
+    ]
+  },
+  {
+    "listing": "/participe.html",
+    "items": [
+      "/participe/como-contribuir.html",
+      "/participe/como-catalogar.html"
     ]
   }
 ]
