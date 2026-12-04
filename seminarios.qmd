@@ -12,9 +12,10 @@ brasileiras e estrangeiras.
 
 ## 2026
 
-### 30/11/2026 --- Híbrido {#fosco-loregian--2026-11-30}
+### 07/12/2026 --- Híbrido {#fosco-loregian--2026-12-07}
 
-- **Palestrante**: [Fosco Loregian](https://tetrapharmakon.github.io/) (TalTech)
+- **Palestrante**: [Fosco Loregian](https://tetrapharmakon.github.io/)
+  (Universidade Tecnológica de Tallinn, TalTech)
 
 - **Horário**: 16h (horário de Brasília)
 
@@ -23,9 +24,26 @@ brasileiras e estrangeiras.
 - **Acesso online**: Para ter acesso ao link da palestra, envie um e-mail para
   [Anny Beatriz Azevedo](pesquisadores/anny-azevedo/anny-azevedo.qmd)
 
-- **Título**: Coends and Beyond
+- **Título**: Funtores podem ter expansões de Taylor? e outros contos do cálculo
+  de coends
 
-- **Resumo**: TBA
+- **Resumo**: Esta palestra apresenta diversas ideias básicas do cálculo de
+  coends por meio de exemplos e analogias ligadas à combinatória, lógica,
+  programação funcional, análise e álgebra. Coends facilitam a construção da
+  intuição sobre como visualizar efetivamente elementos em um "quociente
+  ponderado", e o cálculo de coends torna simples demonstrar afirmações da
+  maneira mais mecânica possível.
+
+  Passarei por vários tópicos distintos: uma forma gráfica de representar
+  elementos do quociente que define um coend, para funtores do tipo
+  $C^{\mathrm{op}} \times C \to \mathbf{Set}$, diversos exemplos extraídos da
+  categoria das espécies combinatórias (o público talvez já tenha ouvido falar
+  de espécies sob o nome de "funtores polinomiais/analíticos"), e alguns fatos
+  sobre forças tensoriais (*tensorial strengths*) para endofuntores de uma
+  categoria monoidal fechada.
+
+  Concluirei a apresentação com algumas reflexões (bem) informais, partindo da
+  conhecida e marcante analogia entre coends e integrais.
 
 - **Observação**: A palestra será ministrada em inglês e faz parte das reuniões
   do [(Co)end Reading Group](eventos/coend-reading-group.qmd).
